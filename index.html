@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Sleep Shift · 今晚就到这里</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar"><div><div class="eyebrow">SLEEP SHIFT</div><h1>今晚就到这里</h1><p class="sub">不追求完美早睡，只把睡觉时间一点点往前移。</p></div><div class="clock" id="clock">--:--</div></header>
+    <section class="hero card"><div><div class="label">今晚目标上床时间</div><div class="goal-time" id="goalTimeText">02:50</div><div class="status" id="statusText">距离睡前流程还有一段时间。</div></div><div class="progress-wrap"><div class="progress-ring" id="progressRing"><span id="progressPct">0%</span></div></div></section>
+    <section class="grid two"><div class="card"><h2>今天的设置</h2><label>目标上床时间<input type="time" id="goalTime" value="02:50" /></label><label>睡前流程提前<select id="windDownMinutes"><option value="30">30 分钟</option><option value="45">45 分钟</option><option value="60" selected>60 分钟</option><option value="90">90 分钟</option></select></label><label>明天起床时间<input type="time" id="wakeTime" value="09:00" /></label><button class="primary" id="saveSettings">保存今晚设置</button></div><div class="card"><h2>睡前 checklist</h2><div id="taskList" class="tasks"></div><button class="ghost" id="resetTasks">重置今晚任务</button></div></section>
+    <section class="card quiet" id="quietCard"><div class="quiet-copy"><div class="label">今晚不要补救人生</div><h2>有事留给明天。</h2><p>写一句就够了，保存后今晚不再想它。</p></div><div class="tomorrow-box"><textarea id="tomorrowInput" maxlength="400" rows="6" placeholder="明天再处理：比如 数学作业 / 回消息 / 收拾书包"></textarea><button id="saveTomorrow">留给明天</button><div class="saved-note" id="savedTomorrow"></div></div></section>
+    <section class="card bed-card"><div><div class="label">真正重要的按钮</div><h2>我已经上床了</h2><p id="bedHint">到了目标时间，按一下就记录今晚。</p></div><button class="bed-button" id="bedButton">上床打卡</button></section>
+    <section class="card"><div class="section-head"><div><div class="label">最近 7 次</div><h2>只和昨天的自己比</h2></div><button class="ghost" id="clearHistory">清空记录</button></div><div class="history" id="history"></div></section>
+    <footer>这是一个本地工具，不上传睡眠记录。它不是医疗诊断工具；如果长期睡眠问题明显影响白天生活，仍建议和家长一起咨询医生。</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
